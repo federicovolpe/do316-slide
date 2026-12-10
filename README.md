@@ -1,5 +1,7 @@
-# DO316 — mappe e schemi animati
+# Red Hat OpenShift Virtualization Administration (DO316) — schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **DO316**.
+Schemi animati (HTML autonomi) per il corso **DO316**.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Visualizzazione online: https://federicovolpe.github.io/do316-slide/Schemi_animati/
+
+Contenuto: solo file HTML. Nessun manuale, PDF, video o materiale ufficiale Red Hat.
