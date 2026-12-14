@@ -8,3 +8,7 @@ Pubblicati su GitHub Pages: https://federicovolpe.github.io/do316-slide/
 - Schemi animati: `Schemi_animati/`
 
 Contenuto: solo file HTML. Nessun manuale, PDF, video o materiale ufficiale Red Hat.
+
+## Licenza
+
+© 2026 Federico Volpe — [CC BY-NC-ND 4.0](LICENSE). Uso didattico personale; vietate ridistribuzione, modifica e uso commerciale. Marchi e contenuti di terze parti restano dei rispettivi proprietari.
